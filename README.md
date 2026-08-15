@@ -1,3 +1,5 @@
+
+
 # [near-synonym](https://github.com/yongzhuo/near-synonym) 
 [![PyPI](https://img.shields.io/pypi/v/near-synonym)](https://pypi.org/project/near-synonym/)
 [![Build Status](https://travis-ci.com/yongzhuo/near-synonym.svg?branch=master)](https://travis-ci.com/yongzhuo/near-synonym)
@@ -11,7 +13,7 @@
 # 一、安装
 ## 1.1 注意事项
    默认不指定numpy版本(标准版numpy==1.20.4)
-   标准版本的依赖包详见 requirements-all.txt
+   标准版本的依赖包详见 requirements.txt
    
 ## 1.2 通过PyPI安装
 ```
@@ -91,7 +93,7 @@ print(score)
 ```
 
 
-## 2.3 使用方法二, 基于继续训练 + promt的bert-mlm形式
+## 2.3 使用方法二, 基于继续训练 + prompt的bert-mlm形式
 ```python3
 import traceback
 import os
@@ -201,4 +203,3 @@ For citing this work, you can refer to the present GitHub project. For example, 
     year = {2024}
 }
 ```
-
